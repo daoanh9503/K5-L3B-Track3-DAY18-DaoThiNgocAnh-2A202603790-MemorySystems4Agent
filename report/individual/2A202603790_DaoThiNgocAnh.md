@@ -5,7 +5,7 @@
 - Họ và tên: Đào Thị Ngọc Anh
 - MSSV: 2A202603790
 - Repo: https://github.com/daoanh9503/K5-L3B-Track3-DAY18-DaoThiNgocAnh-2A202603790-MemorySystems4Agent
-- Commit code đã chạy: `<điền hash sau khi commit>`; log trong `lab/results/` được sinh từ đúng bản code này.
+- Commit code đã chạy: `c999c8c`; log trong `lab/results/` được sinh từ đúng bản code này.
 - Môi trường: Windows 11 Pro (10.0.26300), Python 3.13.13, pytest 8.4.2, chạy offline hoàn toàn (không API key).
 
 ```powershell
@@ -136,8 +136,8 @@ Bonus: **không thực hiện** phần có thể chấm. Code có khung live mod
 | C7 | Định nghĩa chỉ số | 10 | 10 | Công thức quality ghi ở trên |
 | C8 | Giao thức benchmark | 10 | 10 | State tạm, thread recall mới, lặp lại được |
 | C9 | Test cá nhân | 5 | 5 | 4 test + 1 hồi quy, đã thử mutation |
-| C10 | Báo cáo + bằng chứng | 10 | 9 | Cần điền hash commit |
-| | **Tổng** | **100** | **97** | Bonus: 0/10 |
+| C10 | Báo cáo + bằng chứng | 10 | 10 | Log gắn với commit `c999c8c` |
+| | **Tổng** | **100** | **98** | Bonus: 0/10 |
 
 ## AI, tài liệu tham khảo và khó khăn
 
