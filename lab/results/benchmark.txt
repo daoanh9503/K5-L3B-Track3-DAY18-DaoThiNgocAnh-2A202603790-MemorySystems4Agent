@@ -1,0 +1,19 @@
+# Memory Agent Benchmark (offline)
+
+## Standard benchmark
+Dataset: `C:\Users\ADMIN\K5-L3B-Track3-DAY18-DaoThiNgocAnh-2A202603790-MemorySystems4Agent\lab\raw-data\conversations.json`
+10 hội thoại, 101 turn, 14 câu hỏi recall
+
+| Agent    | Agent tokens only | Prompt tokens processed | Cross-session recall | Response quality | Memory growth (bytes) | Compactions |
+| -------- | ----------------: | ----------------------: | -------------------: | ---------------: | --------------------: | ----------: |
+| Baseline |             3,616 |                  21,370 |                 0.00 |             1.29 |                     0 |           0 |
+| Advanced |             3,553 |                  54,603 |                 1.00 |             5.00 |                 1,419 |           0 |
+
+## Long-context stress benchmark
+Dataset: `C:\Users\ADMIN\K5-L3B-Track3-DAY18-DaoThiNgocAnh-2A202603790-MemorySystems4Agent\lab\raw-data\advanced_long_context.json`
+1 hội thoại, 16 turn, 3 câu hỏi recall
+
+| Agent    | Agent tokens only | Prompt tokens processed | Cross-session recall | Response quality | Memory growth (bytes) | Compactions |
+| -------- | ----------------: | ----------------------: | -------------------: | ---------------: | --------------------: | ----------: |
+| Baseline |             3,023 |                  25,900 |                 0.00 |             1.67 |                     0 |           0 |
+| Advanced |             3,143 |                  11,849 |                 1.00 |             5.00 |                   507 |          18 |
